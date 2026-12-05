@@ -5,5 +5,7 @@ Group Name : Kneegears
 
 Members : 
 Rendon, Kennieth L.
+
 Tan, Eldrich Kristian E.
+
 Cogo, Matt Kerby D. 
