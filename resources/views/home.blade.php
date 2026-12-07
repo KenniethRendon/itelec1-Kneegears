@@ -10,6 +10,7 @@
             place your order online, and pick it up when it is ready.
         </p>
         <a href="{{ route('menu') }}" class="btn">View the menu</a>
+        <a href="{{ route('order') }}" class="btn btn-outline">Order now</a>
     </section>
 
     <section>

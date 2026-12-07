@@ -4,6 +4,7 @@
 
 @section('content')
     <h1>Menu</h1>
+    <p><a href="{{ route('order') }}" class="btn">Order now</a></p>
 
     <form method="GET" action="{{ route('menu') }}" class="filter-form">
         <div class="field">

@@ -42,3 +42,22 @@ Cogo, Matt Kerby D.
 7. Start the app:
    ```bash
    php artisan serve
+
+Milestone 3 test checklist
+php artisan serve, then open http://127.0.0.1:8000/
+Home, About, Menu and Contact Us all open from the navigation bar.
+Menu: type "adobo" and press Filter. Pick a category and press Filter. Press Reset.
+Contact Us: submit it empty to see the error messages. Type an invalid email to see the error and check that the other typed values stay. Submit a valid message and look for the green success message.
+In phpMyAdmin, open canteen > contact_messages > Browse to see the saved message.
+Phone width: in Chrome or Edge press F12, then Ctrl+Shift+M (device mode) and check each page at about 375 px wide. The menu button (three lines) should open the navigation.
+
+Milestone 4 test checklist
+In .env AND .env.example, add or change this line, then restart php artisan serve:
+APP_TIMEZONE=Asia/Manila
+Open http://127.0.0.1:8000/order
+Submit empty: errors for name and "Please choose at least one item".
+Enter a name, a past pickup time and an item: error "Pickup time must be in the future". Check the name and quantities stay filled in (old input).
+Enter a name, a future time and quantities, then Place order. You land on the status page with a green flash message, the reference number, the items and the total.
+In phpMyAdmin (canteen database), orders has 1 new row and order_items has one row per item.
+Go back to /order: your name is already filled in and "Your last order" shows the reference (session).
+/track: enter the reference number to open the status page again.
