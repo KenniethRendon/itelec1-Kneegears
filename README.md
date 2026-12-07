@@ -43,7 +43,7 @@ Cogo, Matt Kerby D.
    ```bash
    php artisan serve
 
-Milestone 3 test checklist
+## Milestone 3 test checklist
 php artisan serve, then open http://127.0.0.1:8000/
 Home, About, Menu and Contact Us all open from the navigation bar.
 Menu: type "adobo" and press Filter. Pick a category and press Filter. Press Reset.
@@ -51,7 +51,7 @@ Contact Us: submit it empty to see the error messages. Type an invalid email to 
 In phpMyAdmin, open canteen > contact_messages > Browse to see the saved message.
 Phone width: in Chrome or Edge press F12, then Ctrl+Shift+M (device mode) and check each page at about 375 px wide. The menu button (three lines) should open the navigation.
 
-Milestone 4 test checklist
+## Milestone 4 test checklist
 In .env AND .env.example, add or change this line, then restart php artisan serve:
 APP_TIMEZONE=Asia/Manila
 Open http://127.0.0.1:8000/order
@@ -61,3 +61,16 @@ Enter a name, a future time and quantities, then Place order. You land on the st
 In phpMyAdmin (canteen database), orders has 1 new row and order_items has one row per item.
 Go back to /order: your name is already filled in and "Your last order" shows the reference (session).
 /track: enter the reference number to open the status page again.
+
+## Milestone 5 test checklist
+
+Start the app with `php artisan serve`, then:
+
+1. Admin menu list: http://127.0.0.1:8000/admin/menu-items (also linked as "Admin" in the footer).
+2. Create: click "Add menu item". Save empty to see errors. Add a valid item and look for the green message.
+3. Edit: click Edit on an item, change the price, Save.
+4. Delete: click Delete. A confirmation box appears. Cancel keeps the item, OK deletes it.
+   An item that is already part of an order cannot be deleted. You get a red message telling you to mark it as not available instead.
+5. Orders: http://127.0.0.1:8000/admin/orders. Change the status dropdown of an order and press Update. Open the order to see its items. Then open the customer status page (/orders/ORD-XXXXXX) and check the status changed.
+6. JSON: http://127.0.0.1:8000/api/catalog
+   Optional filters: /api/catalog?category=1  and  /api/catalog?q=adobo
