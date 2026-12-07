@@ -15,6 +15,10 @@
             <div class="alert alert-success" role="status">{{ session('success') }}</div>
         @endif
 
+        @if (session('error'))
+            <div class="alert alert-error" role="alert">{{ session('error') }}</div>
+        @endif
+
         @yield('content')
     </main>
 
