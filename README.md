@@ -42,4 +42,3 @@ Cogo, Matt Kerby D.
 7. Start the app:
    ```bash
    php artisan serve
-   ```
