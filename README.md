@@ -52,8 +52,7 @@ Cogo, Matt Kerby D.
 5. In phpMyAdmin, open `canteen` > `contact_messages` > Browse to see the saved message.
 6. Phone width: in Chrome or Edge press F12, then Ctrl+Shift+M (device mode) and check each page at about 375 px wide. The menu button (three lines) should open the navigation.
 
-## Milestone 4 test checklist
-
+## Milestone 4 
 1. Open http://127.0.0.1:8000/order
 2. Submit empty: errors for name and "Please choose at least one item".
 3. Enter a name, a past pickup time and an item: error "Pickup time must be in the future". Check the name and quantities stay filled in (old input).
@@ -62,7 +61,7 @@ Cogo, Matt Kerby D.
 6. Go back to /order: your name is already filled in and "Your last order" shows the reference (session).
 7. /track: enter the reference number to open the status page again.
 
-## Milestone 5 test checklist
+## Milestone 5 
 
 Start the app with `php artisan serve`, then:
 
