@@ -10,24 +10,23 @@ Tan, Eldrich Kristian E.
 
 Cogo, Matt Kerby D. 
 
-About the project
+## About the project
 
-Scenario: Campus canteen.
-Organization: A food stall in the UCLM canteen that serves students.
+**Scenario:** Campus canteen.
+**Organization:** A food stall in the UCLM canteen that serves students.
 
 Students with short breaks between classes lose much of their time lining up for food, and the stall has trouble tracking orders during peak hours. This Laravel system lets students browse the menu and pre-order for pickup, and lets the stall organize and prepare orders on time.
 
-Features
-•	Menu catalog loaded from MySQL, with search and category filter
-•	Pre-order form with validation; the order and its items are saved together in one DB::transaction()
-•	Order status page and a Track Order lookup by reference number
-•	Home, About, Menu and Contact Us pages (validated Contact form saved to the database)
-•	One Blade layout with reusable header, navigation bar and footer components, usable at phone width
-•	
-Admin pages under /admin: create, list, edit and delete menu items, and update order status
-•	JSON endpoint at /api/catalog
-•	Flash messages, session use, escaped output.
+## Features
 
+- Menu catalog loaded from MySQL, with search and category filter
+- Pre-order form with validation; the order and its items are saved together in one `DB::transaction()`
+- Order status page and a Track Order lookup by reference number
+- Home, About, Menu and Contact Us pages (validated Contact form saved to the database)
+- One Blade layout with reusable header, navigation bar and footer components, usable at phone width
+- Admin pages under `/admin`: create, list, edit and delete menu items, and update order status
+- JSON endpoint at `/api/catalog`
+- Flash messages, session use, escaped output, CSRF tokens on every form
 
 ## Milestone 3 
 
@@ -60,11 +59,13 @@ Start the app with `php artisan serve`, then:
 6. JSON: http://127.0.0.1:8000/api/catalog
    Optional filters: /api/catalog?category=1  and  /api/catalog?q=adobo
 
-Requirements
-Git
-• PHP 8.2 or newer
-• Composer
-• MySQL (for example XAMPP)
+## Requirements
+
+- Git
+- PHP 8.2 or newer
+- Composer
+- MySQL (for example XAMPP)
+
 
 
 ## Setup steps
@@ -100,27 +101,30 @@ Git
    ```bash
    php artisan serve
 
-Pages
-Address	               Page
-/	                     Home
-/about	               About
-/menu	                  Menu with search and category filter
-/order	               lace an order
-/orders/{reference}	   Order status
-/track	               Track an order by reference number
-/contact	               Contact Us
-/admin/menu-items	      Admin: menu items (create, list, edit, delete)
-/admin/orders	         Admin: orders and status updates
-/api/catalog	         JSON menu (optional ?category=ID and ?q=text)
+## Pages
 
-Database
+| Address | Page |
+| --- | --- |
+| `/` | Home |
+| `/about` | About |
+| `/menu` | Menu with search and category filter |
+| `/order` | Place an order |
+| `/orders/{reference}` | Order status |
+| `/track` | Track an order by reference number |
+| `/contact` | Contact Us |
+| `/admin/menu-items` | Admin: menu items (create, list, edit, delete) |
+| `/admin/orders` | Admin: orders and status updates |
+| `/api/catalog` | JSON menu (optional `?category=ID` and `?q=text`) |
 
-Tables: categories, menu_items, orders, order_items, contact_messages. A category has many menu items, an order has many order items, and a menu item has many order items.
+## Database
 
-Updating your copy
+Tables: `categories`, `menu_items`, `orders`, `order_items`, `contact_messages`.
+A category has many menu items, an order has many order items, and a menu item has many order items.
 
-Run git pull. If migrations or seeders changed, run php artisan migrate:fresh --seed again (this rebuilds the database and erases local orders).
+## Updating your copy
 
-Milestone tags
+Run `git pull`. If migrations or seeders changed, run `php artisan migrate:fresh --seed` again (this rebuilds the database and erases local orders).
 
-m1, m2, m3, m4, m5 and final.
+## Milestone tags
+
+`m1`, `m2`, `m3`, `m4`, `m5` and `final`.
