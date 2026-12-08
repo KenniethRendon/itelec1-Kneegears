@@ -43,13 +43,14 @@ Cogo, Matt Kerby D.
    ```bash
    php artisan serve
 
-## Milestone 3 test checklist
-php artisan serve, then open http://127.0.0.1:8000/
-Home, About, Menu and Contact Us all open from the navigation bar.
-Menu: type "adobo" and press Filter. Pick a category and press Filter. Press Reset.
-Contact Us: submit it empty to see the error messages. Type an invalid email to see the error and check that the other typed values stay. Submit a valid message and look for the green success message.
-In phpMyAdmin, open canteen > contact_messages > Browse to see the saved message.
-Phone width: in Chrome or Edge press F12, then Ctrl+Shift+M (device mode) and check each page at about 375 px wide. The menu button (three lines) should open the navigation.
+## Milestone 3 
+
+1. `php artisan serve`, then open http://127.0.0.1:8000
+2. Home, About, Menu and Contact Us all open from the navigation bar.
+3. Menu: type "adobo" and press Filter. Pick a category and press Filter. Press Reset.
+4. Contact Us: submit it empty to see the error messages. Type an invalid email to see the error and check that the other typed values stay. Submit a valid message and look for the green success message.
+5. In phpMyAdmin, open `canteen` > `contact_messages` > Browse to see the saved message.
+6. Phone width: in Chrome or Edge press F12, then Ctrl+Shift+M (device mode) and check each page at about 375 px wide. The menu button (three lines) should open the navigation.
 
 ## Milestone 4 test checklist
 In .env AND .env.example, add or change this line, then restart php artisan serve:
